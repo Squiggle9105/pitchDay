@@ -25,3 +25,13 @@ body
     font-size:24pt;
     font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
+footer
+{
+width:1120px;
+    height:25px;
+    background-color:#124;
+    padding-top:25px;
+    padding-bottom:25px;
+    padding-left:20px;
+    color:#79d;
+}
