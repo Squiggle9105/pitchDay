@@ -1,0 +1,27 @@
+header
+{
+    width:1140px;
+    height:50px;
+    background-color:#124;
+    padding-top:25px;
+    padding-bottom:25px;
+}
+article
+{
+    width:1130px;
+    height:490px;
+    background-color:#79d;
+    padding-left:10px;
+    padding-top:10px;
+}
+body
+{
+    background-color:#aabbee;
+}
+.headertxt
+{
+    text-align:center;
+    color:#aabbee;
+    font-size:24pt;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
